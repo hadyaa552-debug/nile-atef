@@ -1,7 +1,7 @@
 "use client";
 import{useEffect}from"react";
-const PI="+201020067990",PD="0102 006 7990";
-const WU=`https://wa.me/201020067990?text=${encodeURIComponent("مرحباً، لسه سجلت في ريفر ديستريكت — River District وعايز التفاصيل")}`;
+const PI="+201003348755",PD="0100 334 8755";
+const WU=`https://wa.me/201003348755?text=${encodeURIComponent("مرحباً، لسه سجلت في ريفر ديستريكت — River District وعايز التفاصيل")}`;
 const LOGO="https://nile-developments.com/mainsite/wp-content/uploads/2026/06/River-District-Logo-pdf.jpg";
 export default function ThankYou(){
   useEffect(()=>{

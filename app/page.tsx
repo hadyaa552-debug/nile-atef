@@ -2,10 +2,10 @@
 import{useState,useEffect,useRef,FormEvent}from"react";
 import{useRouter}from"next/navigation";
 
-const P="01020067990",PD="0102 006 7990",PI="+201020067990",WN="201020067990";
+const P="01003348755",PD="0100 334 8755",PI="+201003348755",WN="201003348755";
 const WM="مرحباً، محتاج أعرف تفاصيل وأسعار ريفر ديستريكت من النيل — River District Nile Developments";
 const WU=`https://wa.me/${WN}?text=${encodeURIComponent(WM)}`;
-const WK="PASTE_WEB3FORMS_KEY_HERE";
+const WK="72547f6c-5774-47de-adf8-4a0ccddd80aa";
 
 function trackCall(l="call"){if(typeof window!=="undefined"&&(window as any).gtag)(window as any).gtag("event","click_call",{event_category:"contact",event_label:l});}
 function trackWA(l="wa"){if(typeof window!=="undefined"&&(window as any).gtag)(window as any).gtag("event","click_whatsapp",{event_category:"contact",event_label:l});}
